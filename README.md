@@ -1,6 +1,6 @@
-# ❤ Love Heart · TouchDesigner style
+# ❤ Love Heart ·
 
-> 📄 **Code PDF:** [Love_Heart_TouchDesigner_Source_Code.pdf](./Love_Heart_TouchDesigner_Source_Code.pdf) (tap to download)
+>
 > 💻 **Run it:** download this repo with **Code → Download ZIP** and follow the steps below.
 
 **4,000 wireframe birds** dissolve into **460,000 particles**. The particles build a 3D heart made of **"I love you" in 117 languages**, it turns, then crumbles back into dust. Built with three.js and custom GLSL in a single HTML file.
@@ -34,7 +34,7 @@ This renders every frame in order and saves `love_heart_td.mp4`, identical to th
 | `phrases.json` | "I love you" in 117 languages and the font each script uses |
 | `render.py` | Frame-by-frame MP4 export |
 | `fonts/` | Space Grotesk + JetBrains Mono for the titles and HUD |
-| `Love_Heart_TouchDesigner_Source_Code.pdf` | The full code as a PDF, with explanations |
+
 
 ## Change things
 - **Colours:** `RED` / `GRN` in the particle shader, and `vC` in the word shader.
@@ -42,6 +42,4 @@ This renders every frame in order and saves `love_heart_td.mp4`, identical to th
 - **Timing:** `TD0…VAN1` (dissolve, assemble, crumble) and the `KEYS` camera path.
 - **Your own words:** edit `phrases.json` (`[language, text, script]`).
 
-Made by **Arpita Tech AI**. If you make your own version, tag me.
 
-This copy is maintained by **Hamza Ghaffar** ([github.com/hamzaghaffar029](https://github.com/hamzaghaffar029)).
